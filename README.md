@@ -2,6 +2,8 @@
 
 一个基于 Cloudflare Pages 的反应能力测试应用，支持排行榜功能。
 
+直接测试：[https://resp.tinger.host/](https://resp.tinger.host/)。
+
 ## 功能特性
 
 - ⚡ 反应时间测试（5轮取平均值）
