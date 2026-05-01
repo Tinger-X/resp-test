@@ -1,0 +1,7 @@
+name = "resp-test"
+compatibility_date = "2026-05-01"
+pages_build_output_dir = "public"
+
+[[kv_namespaces]]
+binding = "kv"
+id = "your-kv-id"

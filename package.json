@@ -1,0 +1,21 @@
+{
+  "name": "resp-test",
+  "version": "1.0.0",
+  "description": "Reaction time test with leaderboard",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler pages dev public --port 8788",
+    "deploy": "wrangler pages deploy public"
+  },
+  "keywords": [
+    "cloudflare",
+    "pages",
+    "reaction",
+    "test"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.86.0"
+  }
+}

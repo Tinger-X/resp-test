@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>反应能力测试</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="leaderboard-section">
+            <h1>🏆 排行榜</h1>
+            <button id="start-btn" class="btn">开始测试</button>
+            <div id="leaderboard">
+                <div class="leaderboard-header">
+                    <span class="rank-col">名次</span>
+                    <span class="username-col">用户代号</span>
+                    <span class="date-col">测试日期</span>
+                    <span class="sortable-col" data-sort="avgTime">平均 ▼</span>
+                    <span class="sortable-col" data-sort="minTime">最佳</span>
+                    <span class="sortable-col" data-sort="maxTime">最差</span>
+                </div>
+            </div>
+        </div>
+        
+        <div id="test-section" style="display: none;">
+            <div id="test-area">
+                <div id="status-text"></div>
+                <div id="round-display"></div>
+            </div>
+        </div>
+        
+        <div id="result-section" style="display: none;">
+            <h1>测试完成!</h1>
+            <div id="result-details"></div>
+            <div id="upload-section">
+                <input type="text" id="username-input" placeholder="输入你的代号" maxlength="20">
+            </div>
+            <div id="result-buttons">
+                <button id="back-btn" class="btn btn-secondary">返回排行榜</button>
+                <button id="upload-btn" class="btn">上传成绩</button>
+                <button id="retry-btn" class="btn btn-secondary">重新测试</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
