@@ -5,7 +5,6 @@
   "main": "index.js",
   "scripts": {
     "dev": "wrangler pages dev public --port 8788",
-    "prev": "wrangler pages deploy public",
     "prod": "wrangler pages deploy public --branch production"
   },
   "keywords": [
