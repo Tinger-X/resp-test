@@ -140,7 +140,7 @@ function startTest() {
     resultSection.style.display = 'none';
     testSection.style.display = 'flex';
     document.body.style.backgroundColor = '#e53935';
-    statusText.textContent = '点击左键开始测试';
+    statusText.textContent = '点击开始测试';
     roundDisplay.textContent = '';
 }
 
@@ -149,7 +149,7 @@ function startRound() {
     testState.phase = 'waiting';
     testState.startTime = 0;
     document.body.style.backgroundColor = '#e53935';
-    statusText.textContent = '等待变绿后点击鼠标左键';
+    statusText.textContent = '等待变绿后点击';
     roundDisplay.textContent = `第 ${testState.currentRound + 1} / ${testState.totalRounds} 轮`;
     const delay1 = 1000 + Math.random() * 2000;
     testState.timeoutIds.push(setTimeout(() => {

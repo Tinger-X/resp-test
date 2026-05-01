@@ -250,15 +250,93 @@ h1 {
 }
 
 @media (max-width: 600px) {
-    .leaderboard-header, .leaderboard-item {
-        flex-wrap: wrap;
-        font-size: 14px;
+    #app {
+        padding: 10px;
     }
+
+    #leaderboard-section, #result-section {
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .leaderboard-header, .leaderboard-item {
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+
+    .leaderboard-scroll-wrapper {
+        overflow-x: auto;
+        margin: 0 -10px;
+        padding: 0 10px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .leaderboard-scroll-wrapper::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    .leaderboard-scroll-wrapper::-webkit-scrollbar-thumb {
+        background: #ccc;
+        border-radius: 3px;
+    }
+
+    .leaderboard-scroll-wrapper p {
+        min-width: 500px;
+    }
+
     .date-col {
         display: none;
     }
+
+    .rank-col {
+        width: 40px;
+        flex-shrink: 0;
+    }
+
+    .username-col {
+        flex: 1;
+        min-width: 60px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .sortable-col, .avg-col, .min-col, .max-col {
+        width: 60px;
+        flex-shrink: 0;
+    }
+
+    #result-details {
+        font-size: 14px;
+    }
+
+    .result-stat {
+        padding: 8px 0;
+    }
+
+    #username-input {
+        font-size: 16px;
+        padding: 12px;
+    }
+
     #result-buttons {
         flex-direction: column;
         gap: 10px;
+    }
+
+    #result-buttons .btn {
+        width: 100%;
+    }
+
+    #status-text {
+        font-size: 32px;
+    }
+
+    #round-display {
+        font-size: 18px;
     }
 }
